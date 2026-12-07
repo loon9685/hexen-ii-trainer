@@ -1,0 +1,7 @@
+{
+  "package": "hexen-ii-trainer",
+  "target": "Hexen II",
+  "version": "v1.6.6",
+  "arch": "x86_64",
+  "salt": "cb43b4"
+}

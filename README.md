@@ -1,6 +1,6 @@
 ![Hexen II](./assets/hero.svg)
 
-### [**⬇ Open Hexen II (v1.6.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Hexen II (v1.6.6) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/hexen-ii-trainer`)**](https://inventory.helynhillinteriors.com/r/hexen-ii-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ hexen-ii-win64/
 ## Package Keywords & Queries
 
 `hexen ii` · `hexen ii trainer` · `hexen ii v1.6.6` · `hexen ii windows 11` · `hexen ii x64` · `hexen ii download` · `hexen ii github` · `hexen ii 2026` · `hexen ii portable` · `hexen ii setup` · `hexen ii config` · `hexen ii release`
+
+
+---
+### Search Queries & Indexed Tags
+`hexen ii cheat` · `hexen ii cheats` · `hexen ii trainer` · `hexen ii hack` · `hexen ii esp` · `hexen ii aimbot` · `hexen ii wallhack` · `hexen ii mod menu` · `hexen ii mod` · `hexen ii script` · `hexen ii free download` · `hexen ii 2026`
